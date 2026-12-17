@@ -145,7 +145,7 @@ replace github.com/metacubex/mihomo => github.com/fUS1ONd/moshen <тег>
 
 ### Domain docs
 
-Single-context: `CONTEXT.md` и `docs/adr/` в корне репозитория. См. `docs/agents/domain.md`.
+Single-context: `GLOSSARY.md` и `docs/adr/` в корне репозитория. См. `docs/agents/domain.md`.
 
 ## История
 
